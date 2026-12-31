@@ -11,7 +11,7 @@
 <link rel="icon" href="assets/img/favicon.svg">
 <link rel="preload" href="assets/fonts/manrope-400-500-600-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/plusjakartasans-500-600-700-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/hero-poster.svg" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/hero-poster.webp" fetchpriority="high">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/nav.js" defer></script>
 <script src="assets/analytics.js" defer></script>
@@ -34,7 +34,7 @@
 <main id="top">
 <section class="hero">
  <div class="bg" role="img" aria-label="A chiropractor explaining the spine at Anthony Medical &amp; Chiropractic Center"></div>
- <video class="bgv" autoplay muted loop playsinline preload="none" poster="assets/img/hero-poster.svg" aria-hidden="true" tabindex="-1" data-video="assets/video/hero.mp4"></video>
+ <video class="bgv" autoplay muted loop playsinline preload="none" poster="assets/img/hero-poster.webp" aria-hidden="true" tabindex="-1" data-video="assets/video/hero.mp4"></video>
 <script>document.addEventListener("DOMContentLoaded",function(){var v=document.querySelector("video.bgv[data-video]");if(!v)return;function arm(){if(v.getAttribute("data-armed"))return;v.setAttribute("data-armed","1");var s=document.createElement("source");s.type="video/mp4";s.src=v.getAttribute("data-video");v.appendChild(s);v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}if(window.requestIdleCallback)window.requestIdleCallback(arm,{timeout:2000});else window.addEventListener("load",arm);});</script>
  <div class="veil"></div>
  <div class="wrap">
@@ -218,7 +218,7 @@
    <span class="rating">&#9733; 4.9 of 5 on Google, based on 314 reviews</span>
   </div>
   <div id="ghl-reviews-widget" class="ghl-slot" data-pending="ghl-review-widget">
-  <div class="rev-grid ghl-fallback"><figure class="rev"><div class="stars" aria-label="Google review">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>Staff is always friendly &amp; welcoming. 10/10 recommend Dr. Matt</blockquote><cite>Emily K<small>Google review</small></cite></figure><figure class="rev"><div class="stars" aria-label="Google review">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>The chiropractor was excellent and professional. He knows his stuff. Yet he can not preform miracles in one visit. As I have a very old injury but he gave me some relief. Then the message by Rachel was Excellent!! She pushed and rolled and applied much pressure to my tight muscles ( I thought were fat patches, lol). I feel good and will be returning for more relief.</blockquote><cite>Tina R<small>Google review</small></cite></figure><figure class="rev"><div class="stars" aria-label="Google review">&#9733;&#9733;&#9733;&#9733;&#9733;</div><blockquote>I have to give props to Sebastian, the massage therapist at this location. Don’t let his age fool you! This young man has a gift for healing. I have had many massages over the years, and he has released tightness and found the roots of muscles pulling and causing injury! Honestly, in my 20 years of getting massages, he has been the hands-down (pun intended) best! Also, as a woman, I feel very safe with him. I would trust him to work on my daughters. NGL, at first I thought, “Oh great, a young kid. I need a good massage.” 😂 But I was wrong for that presumption- HE is gifted! And Dr. Kelly is excellent! Full of joy every time, and it is contagious! She is so knowledgeable.</blockquote><cite>Stephanie E<small>Google review</small></cite></figure></div>
+  <iframe class="lc_reviews_widget" title="Patient reviews" src="https://reputationhub.site/reputation/widgets/review_widget/tpQkMet4Y9d2i5WnxmmP?widgetId=6b36948376eb8485e5d7e32b" frameborder="0" scrolling="no" loading="lazy" style="min-width:100%;width:100%;"></iframe>
   </div>
  </div>
 </section>
@@ -274,5 +274,6 @@
 <div class="scta" id="scta" role="region" aria-label="New patient specials and call"><div class="wrap"><a class="btn btn-primary" href="special/">See New Patient Specials</a><a class="btn btn-ghost" href="tel:5123167930">Call (512) 316-7930</a></div></div>
 <script src="assets/sticky-cta.js" defer></script>
 <link rel="stylesheet" href="assets/amc-chat/widget.css"><script src="assets/amc-chat/widget.js" data-amc-clinic="west-georgetown" defer></script>
+<script src="https://reputationhub.site/reputation/assets/review-widget.js" defer></script>
 </body>
 </html>
