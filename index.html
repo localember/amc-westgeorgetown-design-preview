@@ -35,7 +35,7 @@
 <section class="hero">
  <div class="bg" role="img" aria-label="A chiropractor explaining the spine at Anthony Medical &amp; Chiropractic Center"></div>
  <video class="bgv" autoplay muted loop playsinline preload="none" poster="assets/img/hero-poster.webp" aria-hidden="true" tabindex="-1" data-video="assets/video/hero.mp4"></video>
-<script>document.addEventListener("DOMContentLoaded",function(){var v=document.querySelector("video.bgv[data-video]");if(!v)return;function arm(){if(v.getAttribute("data-armed"))return;v.setAttribute("data-armed","1");var s=document.createElement("source");s.type="video/mp4";s.src=v.getAttribute("data-video");v.appendChild(s);v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}if(window.requestIdleCallback)window.requestIdleCallback(arm,{timeout:2000});else window.addEventListener("load",arm);});</script>
+<script>window.addEventListener("load",function(){var v=document.querySelector("video.bgv[data-video]");if(!v)return;var kicked=false;function arm(){if(document.hidden){document.addEventListener("visibilitychange",function onv(){if(document.hidden)return;document.removeEventListener("visibilitychange",onv);arm();});return;}if(v.getAttribute("data-armed"))return;v.setAttribute("data-armed","1");var s=document.createElement("source");s.type="video/mp4";s.src=v.getAttribute("data-video");v.appendChild(s);v.load();var p=v.play();if(p&&p.catch)p.catch(function(){});}function kick(){if(kicked)return;kicked=true;if(window.requestIdleCallback)window.requestIdleCallback(arm);else arm();}setTimeout(kick,12000);["pointerdown","keydown","scroll"].forEach(function(ev){window.addEventListener(ev,kick,{once:true,passive:true});});});</script>
  <div class="veil"></div>
  <div class="wrap">
   <div class="eyebrow" style="color:#fff">Chiropractor West Georgetown, Texas</div>
@@ -218,7 +218,7 @@
    <span class="rating">&#9733; 4.9 of 5 on Google, based on 314 reviews</span>
   </div>
   <div id="ghl-reviews-widget" class="ghl-slot" data-pending="ghl-review-widget">
-  <iframe class="lc_reviews_widget" title="Patient reviews" src="https://reputationhub.site/reputation/widgets/review_widget/tpQkMet4Y9d2i5WnxmmP?widgetId=6b36948376eb8485e5d7e32b" frameborder="0" scrolling="no" loading="lazy" style="min-width:100%;width:100%;"></iframe>
+  <iframe class="lc_reviews_widget" title="Patient reviews" data-src="https://reputationhub.site/reputation/widgets/review_widget/tpQkMet4Y9d2i5WnxmmP?widgetId=6b36948376eb8485e5d7e32b" frameborder="0" scrolling="no" style="min-width:100%;width:100%;"></iframe>
   </div>
  </div>
 </section>
@@ -273,7 +273,7 @@
 </footer>
 <div class="scta" id="scta" role="region" aria-label="New patient specials and call"><div class="wrap"><a class="btn btn-primary" href="special/">See New Patient Specials</a><a class="btn btn-ghost" href="tel:5123167930">Call (512) 316-7930</a></div></div>
 <script src="assets/sticky-cta.js" defer></script>
-<link rel="stylesheet" href="assets/amc-chat/widget.css"><script src="assets/amc-chat/widget.js?v=leo129c" data-amc-clinic="west-georgetown" defer></script>
-<script src="https://reputationhub.site/reputation/assets/review-widget.js" defer></script>
+<link rel="stylesheet" href="assets/amc-chat/widget.css?v=leo129d"><script src="assets/amc-chat/widget.js?v=leo129c" data-amc-clinic="west-georgetown" defer></script>
+<script>window.addEventListener("load",function(){function start(){if(document.hidden){document.addEventListener("visibilitychange",function onv(){if(document.hidden)return;document.removeEventListener("visibilitychange",onv);start();});return;}var frame=document.querySelector("iframe.lc_reviews_widget[data-src]");if(!frame)return;function reveal(){if(frame.getAttribute("src"))return;frame.setAttribute("src",frame.getAttribute("data-src"));if(!document.querySelector("script[data-amc-reviews]")){var s=document.createElement("script");s.src="https://reputationhub.site/reputation/assets/review-widget.js";s.defer=true;s.setAttribute("data-amc-reviews","1");document.body.appendChild(s);}}if(!("IntersectionObserver" in window)){reveal();return;}var io=new IntersectionObserver(function(entries){for(var i=0;i<entries.length;i++){if(entries[i].isIntersecting){reveal();io.disconnect();}}}, {rootMargin:"200px"});io.observe(frame);}if(window.requestIdleCallback)window.requestIdleCallback(start);else start();});</script>
 </body>
 </html>
